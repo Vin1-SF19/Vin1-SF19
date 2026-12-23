@@ -1,315 +1,298 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0d1117,100:ff0000&text=Vin1-SF19&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18"/>
-
-<br/>
+<img width="100%" src="./assets/github-banner.png" alt="Vinicius Floriano — Full Stack, AI and Infrastructure"/>
 
 <a href="https://github.com/Vin1-SF19">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2400&pause=900&color=FF3131&center=true&vCenter=true&width=900&lines=Building+multi-module+enterprise+panels;Next.js+16+%E2%80%A2+React+19+%E2%80%A2+TypeScript+strict;Designing+autonomous+agent+squads;AI-driven+development+%E2%80%A2+Claude+API;Crafting+secure+%26+scalable+systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=8BAFC8&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+enterprise+software;Engineering+local+AI+and+agent+systems;From+frontend+to+production+infrastructure;Automating+what+should+not+be+manual" alt="Building enterprise software, local AI and production infrastructure"/>
 </a>
 
-<br/>
-<br/>
-
-<a href="https://github.com/Vin1-SF19">
-  <img src="https://img.shields.io/github/followers/Vin1-SF19?style=for-the-badge&logo=github&label=FOLLOWERS&color=ff0000&labelColor=0d1117"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Vin1-SF19&style=for-the-badge&color=ff0000&label=PROFILE+VIEWS"/>
-&nbsp;
-<a href="https://github.com/Vin1-SF19?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECTS-OPEN-ff0000?style=for-the-badge&logo=github&labelColor=0d1117"/>
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-BUILDING-22c55e?style=for-the-badge&labelColor=0d1117"/>
+<p>
+  <a href="https://github.com/Vin1-SF19?tab=followers"><img src="https://img.shields.io/github/followers/Vin1-SF19?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=526579&amp;labelColor=161b22" alt="GitHub followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Vin1-SF19&amp;style=flat-square&amp;color=526579&amp;label=Profile+views" alt="Profile views"/>
+  <a href="https://github.com/Vin1-SF19?tab=repositories"><img src="https://img.shields.io/badge/-Repositories-526579?style=flat-square&amp;logo=github&amp;labelColor=161b22" alt="Repositories"/></a>
+</p>
 
 </div>
 
----
+## About me
 
-## 💫 About Me
+I'm a full stack developer from Brazil working at the intersection of enterprise software, artificial intelligence and infrastructure. I build internal platforms, integrate business workflows, and manage the systems that keep them running in production.
+
+My work spans the entire development lifecycle: from interface design and application architecture to self-hosted LLMs, networking, automated deployment and production troubleshooting.
 
 ```typescript
 const vinicius = {
-  role: "Full Stack Engineer",
-  location: "🇧🇷 Brazil",
+  username: "Vin1-SF19",
+  location: "Santa Catarina, Brazil",
+  role: "Full Stack Developer | AI & Infrastructure",
+
   focus: [
-    "Multi-module enterprise systems",
-    "AI-driven development workflows",
-    "Real-time data architectures",
-    "Secure permission models",
+    "Enterprise applications and modular architectures",
+    "Local LLMs, AI agents and intelligent automation",
+    "Cloud and self-hosted infrastructure",
+    "Secure APIs, integrations and real-time systems",
   ],
-  currentlyBuilding: {
-    PainelAlpha: "25+ module enterprise panel (Next.js 16 + React 19)",
-    AgentsBrain: "Visual orchestrator for autonomous AI squad",
-    AlphaInstagram: "Electron + IA content factory",
-  },
-  philosophy: "Ship clean. Validate everything. Trust nothing client-side.",
-  learning: ["Prompt engineering at scale", "System design", "DX automation"],
-}
+
+  building: ["Painel Alpha", "Alpak.AI", "Byecel", "Bibble"],
+
+  approach: "Build it. Secure it. Deploy it. Keep it running.",
+};
 ```
 
----
-
-## ⚡ Tech Stack
+## Technical stack
 
 <div align="center">
 
-**Frontend**
+### Frontend & Desktop
 
-<img src="https://img.shields.io/badge/Next.js%2016-0d1117?style=for-the-badge&logo=next.js&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/React%2019-0d1117?style=for-the-badge&logo=react&logoColor=61dafb"/>
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178c6"/>
-<img src="https://img.shields.io/badge/Tailwind%20v4-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8"/>
-<img src="https://img.shields.io/badge/Framer%20Motion-0d1117?style=for-the-badge&logo=framer&logoColor=ff3366"/>
-<img src="https://img.shields.io/badge/shadcn%2Fui-0d1117?style=for-the-badge&logo=shadcnui&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Radix%20UI-0d1117?style=for-the-badge&logo=radixui&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Zustand-0d1117?style=for-the-badge&logo=react&logoColor=ff3131"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,electron&amp;theme=dark" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS and Electron"/>
 
-<br/>
+<sub>Next.js · React · TypeScript · Tailwind CSS · Electron</sub>
 
-**Backend & Data**
+<p>shadcn/ui · Radix UI · Framer Motion · Zustand · Three.js</p>
 
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=339933"/>
-<img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Turso%2FLibSQL-0d1117?style=for-the-badge&logo=sqlite&logoColor=4fc3f7"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169e1"/>
-<img src="https://img.shields.io/badge/Auth.js%20v5-0d1117?style=for-the-badge&logo=authelia&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Pusher-0d1117?style=for-the-badge&logo=pusher&logoColor=300d4f"/>
-<img src="https://img.shields.io/badge/Zod-0d1117?style=for-the-badge&logo=zod&logoColor=3068b7"/>
+### Backend, APIs & Data
 
-<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,sqlite,redis,py&amp;theme=dark" alt="Node.js, Prisma, PostgreSQL, SQLite, Redis and Python"/>
 
-**AI / Automation**
+<sub>Node.js · Prisma · PostgreSQL · SQLite · Redis · Python</sub>
 
-<img src="https://img.shields.io/badge/Claude%20API-0d1117?style=for-the-badge&logo=anthropic&logoColor=d97706"/>
-<img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Cursor-0d1117?style=for-the-badge&logo=cursor&logoColor=ff3131"/>
-<img src="https://img.shields.io/badge/Puppeteer-0d1117?style=for-the-badge&logo=puppeteer&logoColor=40b5a4"/>
-<img src="https://img.shields.io/badge/AWS%20Textract-0d1117?style=for-the-badge&logo=amazonaws&logoColor=ff9900"/>
-<img src="https://img.shields.io/badge/Electron-0d1117?style=for-the-badge&logo=electron&logoColor=47848f"/>
+<p>REST APIs · Auth.js · Zod · Turso/libSQL · Pusher · OpenSearch · Server-Sent Events</p>
 
-<br/>
+### AI & Intelligent Automation
 
-**Tools & DevOps**
+<p>
+  <img src="https://img.shields.io/badge/Claude_API-161b22?style=flat-square&amp;logo=anthropic&amp;logoColor=c9d1d9" alt="Claude API"/>
+  <img src="https://img.shields.io/badge/OpenAI-161b22?style=flat-square&amp;logo=openai&amp;logoColor=c9d1d9" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/llama.cpp-161b22?style=flat-square" alt="llama.cpp"/>
+  <img src="https://img.shields.io/badge/Qwen-161b22?style=flat-square" alt="Qwen"/>
+  <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square" alt="Model Context Protocol"/>
+  <img src="https://img.shields.io/badge/Onyx-161b22?style=flat-square" alt="Onyx"/>
+  <img src="https://img.shields.io/badge/NVIDIA-161b22?style=flat-square&amp;logo=nvidia&amp;logoColor=76b900" alt="NVIDIA"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,vercel,bash,postman" />
+<p>Local model inference · GGUF quantization · Agent orchestration · Tool calling<br/>
+Context management · Persistent memory · Retrieval · OCR · Prompt engineering</p>
+
+### Infrastructure & DevOps
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,vercel,bash,githubactions&amp;theme=dark" alt="Linux, Ubuntu, Docker, Nginx, Cloudflare, Vercel, Bash and GitHub Actions"/>
+
+<sub>Linux · Ubuntu Server · Docker · Nginx · Cloudflare · Vercel · Bash · GitHub Actions</sub>
+
+<p>Docker Compose · Coolify · VPS · CI/CD · systemd · SSH · DNS · TLS<br/>
+VPN · Samba/SMB · QNAP NAS · S3-compatible object storage</p>
+
+### Development Tools & Integrations
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&amp;theme=dark" alt="Git, GitHub, VS Code and Postman"/>
+
+<p>Cursor · Claude Code · OpenCode · Puppeteer · Playwright · Apache Tika<br/>
+Google Workspace APIs · Google Calendar · Google Meet · SMTP · Payment APIs</p>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ Panel Alpha
-**Enterprise Management System**
+<h3>Painel Alpha</h3>
+<sub>Enterprise management platform</sub>
 
-Multi-tenant operational panel with **25+ integrated modules** covering operations, CRM, fiscal compliance, HR and team management.
+<p>Centralized operational platform with 25+ integrated modules, including CRM, support, scheduling, finance, compliance, HR and internal workflows.</p>
 
-`Next.js 16` `React 19` `Prisma + Turso`
-`Auth.js v5` `Pusher Real-time` `Tailwind v4`
+<p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Prisma</code></p>
 
-🔒 Sector-based permission system
-⚡ Real-time notifications via Pusher
-🤖 Embedded AI assistant (Claude API)
-📊 Custom OCR pipeline for bank statements
+<ul>
+<li>Role- and sector-based access control</li>
+<li>Real-time notifications and business automation</li>
+<li>Google Workspace and internal API integrations</li>
+<li>Embedded AI and document-processing workflows</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 AgentsBrain
-**Visual AI Squad Orchestrator**
+<h3>Alpak.AI</h3>
+<sub>Local AI development workspace</sub>
 
-Local desktop tool to visualize and manage a specialized **squad of 20+ AI agents** in an atomic graph layout.
+<p>Self-hosted environment for AI-assisted development, intelligent agents, project management and local model execution.</p>
 
-`Next.js 15` `@xyflow/react` `Framer Motion`
-`Monaco Editor` `react-markdown`
+<p><code>Local LLMs</code> <code>MCP</code> <code>OpenCode</code> <code>Linux</code></p>
 
-🌌 Animated starfield background
-🎯 Click-to-detail per agent
-✏️ Inline Markdown editor with safe writes
-📓 Session journal + decision history
+<ul>
+<li>Project-scoped agent sessions</li>
+<li>Context and token-budget management</li>
+<li>Persistent project memory and tool catalogs</li>
+<li>Infrastructure and resource monitoring</li>
+</ul>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📸 AlphaInstagram
-**Content Generation Factory**
+<h3>Byecel</h3>
+<sub>Self-hosted deployment infrastructure</sub>
 
-Electron desktop app that automates Instagram content creation: carousels, posts and reels via AI agents + Puppeteer.
+<p>Private deployment initiative designed to centralize application hosting, automated releases and infrastructure management.</p>
 
-`Electron` `Puppeteer` `OpenAI` `Replicate`
-`Python yt-dlp` `Mistral AI`
+<p><code>Docker</code> <code>Coolify</code> <code>Ubuntu</code> <code>Cloudflare</code></p>
 
-🎬 Reels auto-editor with template validation
-🧩 Podcast-to-cuts pipeline
-🤖 Agent-driven generation per channel
+<ul>
+<li>Containerized application environments</li>
+<li>Git-based deployment workflows</li>
+<li>Reverse proxy, domain and access management</li>
+<li>Self-hosted storage architecture</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Bibble Assistant
-**In-Panel AI Companion**
+<h3>Bibble</h3>
+<sub>Integrated AI companion</sub>
 
-Conversational AI integrated into Panel Alpha. Migrated from Gemini → Claude for reliable tool use.
+<p>Intelligent assistant embedded in Painel Alpha, built to help users navigate the platform, retrieve information and execute authorized actions.</p>
 
-`Anthropic SDK` `Streaming SSE` `Prompt Caching`
-`Tool Use` `Server Actions`
+<p><code>Anthropic SDK</code> <code>SSE</code> <code>Tool Use</code></p>
 
-🎭 Custom persona engine
-🔧 Permission-aware tool catalog
-⚡ Low-latency streaming responses
-🔐 Ownership-validated actions
+<ul>
+<li>Permission-aware tool execution</li>
+<li>Custom assistant persona</li>
+<li>Streaming responses and prompt caching</li>
+<li>Context-aware actions inside the application</li>
+</ul>
 
 </td>
 </tr>
-</table>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vin1-SF19&show_icons=true&theme=algolia&bg_color=0d1117&title_color=ff3131&icon_color=ff3131&text_color=ffffff&border_color=ff0000&include_all_commits=true&count_private=true"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Vin1-SF19&theme=algolia&background=0d1117&stroke=ff0000&ring=ff3131&fire=ff3131&currStreakLabel=ffffff&border=ff0000"/>
-
-<br/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vin1-SF19&layout=compact&theme=algolia&bg_color=0d1117&title_color=ff3131&text_color=ffffff&border_color=ff0000&hide=html,css&langs_count=8"/>
-
-<br/>
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vin1-SF19&bg_color=0d1117&color=ffffff&line=ff3131&point=ff0000&area=true&hide_border=false&custom_title=Contribution+Activity"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Vin1-SF19/Vin1-SF19/output/github-snake-dark.svg" />
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Vin1-SF19&theme=algolia&no-frame=true&no-bg=true&row=1&column=7&margin-w=10&margin-h=10"/>
-
-</div>
-
----
-
-## 💡 Engineering Principles
-
-<div align="center">
-
-<table>
 <tr>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-🔒
-**Security First**
-Auth everywhere
-Zod everything
-Validate ownership
+<h3>AgentsBrain</h3>
+<sub>Visual AI agent orchestrator</sub>
 
-</td>
-<td align="center" width="25%">
+<p>Local visual workspace for organizing and managing a squad of 20+ specialized AI agents through an interactive graph.</p>
 
-⚡
-**Performance**
-Server Components
-Streaming SSR
-Prompt caching
+<p><code>Next.js</code> <code>React Flow</code> <code>Monaco Editor</code></p>
+
+<ul>
+<li>Agent visualization and configuration</li>
+<li>Session journals and decision history</li>
+<li>Integrated Markdown editing</li>
+</ul>
 
 </td>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-🎨
-**Clean UX**
-Dark by default
-Framer Motion
-Accessibility AA
+<h3>AlphaInstagram</h3>
+<sub>AI-powered content automation</sub>
+
+<p>Desktop application designed to automate content production, from generation to processing and editing.</p>
+
+<p><code>Electron</code> <code>Puppeteer</code> <code>OpenAI</code> <code>Python</code></p>
+
+<ul>
+<li>Agent-driven content pipelines</li>
+<li>Automated video and carousel workflows</li>
+<li>Browser automation and template validation</li>
+</ul>
 
 </td>
-<td align="center" width="25%">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🤖
-**AI-Driven**
-Agent squads
-Memory persistence
-Pattern libraries
+<h3>InMetroGo</h3>
+<sub>Import operations &amp; product management</sub>
+
+<p>Import workflow prototype focused on spreadsheet ingestion, product catalogs, NCM classification, labeling and operational efficiency.</p>
+
+<p><code>Next.js</code> <code>TypeScript</code> <code>SheetJS</code> <code>Playwright</code></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>AlphaLink</h3>
+<sub>Logistics &amp; international trade</sub>
+
+<p>Platform in development to centralize freight quotations, commercial proposals, negotiations and communication between importers and freight agents.</p>
+
+<p><code>Logistics</code> <code>Business workflows</code> <code>Web applications</code></p>
 
 </td>
 </tr>
 </table>
 
+---
+
+## Systems I work with
+
+| Area | Experience |
+| --- | --- |
+| Application architecture | Modular enterprise systems, access control, API design and real-time workflows |
+| Local AI | Self-hosted language models, GPU inference, model configuration, tool calling and context optimization |
+| Automation | Multi-agent workflows, OCR, document processing, browser automation and spreadsheet ingestion |
+| Infrastructure | Linux servers, containers, networking, remote access, reverse proxies and deployment environments |
+| Data & integrations | PostgreSQL, Redis, OpenSearch, object storage, Google Workspace and business APIs |
+| Quality & security | Input validation, authorization, automated tests, CI/CD and production troubleshooting |
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vin1-SF19&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;theme=github_dark&amp;bg_color=0d1117&amp;title_color=8bafc8&amp;icon_color=8bafc8&amp;text_color=c9d1d9&amp;hide_border=true" alt="GitHub statistics"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Vin1-SF19&amp;theme=github-dark-blue&amp;background=0d1117&amp;ring=8bafc8&amp;fire=8bafc8&amp;currStreakLabel=8bafc8&amp;hide_border=true" alt="GitHub contribution streak"/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vin1-SF19&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;bg_color=0d1117&amp;title_color=8bafc8&amp;text_color=c9d1d9&amp;hide_border=true" alt="Most used languages in GitHub repositories"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vin1-SF19&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=7d9ab4&amp;point=c9d1d9&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+
+</div>
+
+## Contribution snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Vin1-SF19/Vin1-SF19/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
+
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## Engineering principles
 
-<div align="center">
+- **Security by design.** Never trust client-side authorization. Validate inputs, permissions and resource ownership on the server.
+- **Own the entire lifecycle.** Understand the application, its dependencies, deployment and production behavior.
+- **Automate with purpose.** Use AI and automation to remove repetitive work, not to replace engineering judgment.
+- **Keep systems understandable.** Prefer modular architectures, explicit boundaries, meaningful tests and practical documentation.
+- **Build for real users.** Prioritize reliable workflows, responsive interfaces and maintainability over unnecessary complexity.
 
-<a href="https://www.linkedin.com/in/vinicius-de-souza-floriano-498530220">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0a66c2"/>
-</a>
-&nbsp;
-<a href="mailto:vfloriano387@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335"/>
-</a>
-&nbsp;
-<a href="https://github.com/Vin1-SF19">
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff"/>
-</a>
+## Currently exploring
 
-</div>
-
----
-
-## 🎯 Current Goals
-
-```diff
-+ Ship Panel Alpha v2 with sector-based permissions
-+ Migrate all AI calls from Gemini to Claude API
-+ Open-source AgentsBrain as a community tool
-+ Master Anthropic SDK (tool use + streaming + caching)
-! Refine multi-tenant architecture patterns
-~ Explore Edge Functions and Workers
-```
+- Efficient local LLM inference, context management and reliable agent orchestration.
+- AI-assisted software development with controlled, project-scoped access.
+- Self-hosted infrastructure, automated deployment and resilient application architecture.
+- Intelligent document processing and automation for enterprise workflows.
 
 ---
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia&border=ff0000&bgColor=0d1117"/>
+<h3>Let's connect</h3>
 
-<br/>
-<br/>
+<a href="https://www.linkedin.com/in/vinicius-de-souza-floriano-498530220"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=8bafc8" alt="LinkedIn"/></a>
+<a href="mailto:vfloriano387@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=8bafc8" alt="Email"/></a>
+<a href="https://github.com/Vin1-SF19"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=c9d1d9" alt="GitHub"/></a>
 
-> *"Code is read more than written. Build for the next person — even if it's future you."*
+<br/><br/>
 
-<br/>
+<sub><i>Code is only part of the work. Making it run reliably is the rest.</i></sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:ff0000,50:7a0000,100:0d1117&animation=fadeIn"/>
 
 </div>
